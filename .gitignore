@@ -1,0 +1,42 @@
+# Build folders
+bin/
+obj/
+out/
+publish/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+*.env
+
+# SQLite database (don’t push local DB)
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets
+appsettings.Development.json
+appsettings.Local.json
+
+# Dotnet tools
+*.dotnet/
+*.dotnet_tool/
+
+# Others
+*.DS_Store
+Thumbs.db
